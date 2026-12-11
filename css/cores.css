@@ -1,0 +1,151 @@
+/* =====================================================================
+   PALETA DE CORES DO SITE
+   ---------------------------------------------------------------------
+   Para mudar o visual, altere só os valores deste arquivo (códigos como
+   #6c5bd1). Todo o resto do site usa estas cores.
+   - O 1º bloco (:root) é o TEMA CLARO.
+   - O 2º bloco ([data-tema="escuro"]) é o TEMA NOTURNO.
+   Dica: mude primeiro as "cores principais"; as demais são ajustes finos.
+   ===================================================================== */
+
+:root{
+  color-scheme:light;
+
+  /* ---- 1. Cores principais ---- */
+  --cor-primaria:#6c5bd1;              /* botões principais, abas ativas, barras de progresso */
+  --cor-primaria-texto:#ffffff;        /* texto escrito sobre a cor primária */
+  --cor-secundaria:#6554c8;            /* textos de destaque, ícones, links, números */
+  --cor-realce:#9a8be8;                /* contorno ao passar o mouse sobre as alternativas */
+  --cor-destaque:#e07fd0;              /* detalhes em rosa: fim da barra de progresso, ícones */
+  --cor-destaque-botao-1:#f192db;      /* botão "Começar prova": início do degradê */
+  --cor-destaque-botao-2:#e3a2f7;      /* botão "Começar prova": fim do degradê */
+  --cor-destaque-botao-texto:#2d1b6b;  /* texto do botão "Começar prova" */
+  --cor-foco:#e0a800;                  /* contorno ao navegar pelo teclado (acessibilidade) */
+
+  /* ---- 2. Fundo e texto ---- */
+  --cor-fundo:#eef0fb;                 /* fundo da página */
+  --cor-cartao:#ffffff;                /* cartões e janelas */
+  --cor-cartao-suave:#f2f0fd;          /* alternativas, abas, etiquetas, caixas internas */
+  --cor-texto:#1f1d3d;                 /* texto principal */
+  --cor-texto-suave:#6f7090;           /* textos secundários e legendas */
+  --cor-borda:#e3e5f4;                 /* linhas, divisórias e fundo das barras */
+  --cor-sombra:rgba(90,72,190,.09);    /* sombra dos cartões */
+
+  /* ---- 3. Acerto e erro ---- */
+  --cor-acerto:#1fb59a;                /* menta: bordas, gráficos, textos de acerto */
+  --cor-acerto-fundo:#dcf6ef;          /* fundo da alternativa certa */
+  --cor-acerto-selo:#0f8f78;           /* etiqueta "Você acertou!" */
+  --cor-erro:#e9507f;                  /* rosa-avermelhado: bordas, gráficos, textos de erro */
+  --cor-erro-fundo:#fde6ef;            /* fundo da alternativa errada */
+  --cor-erro-selo:#d03368;             /* etiqueta "Você errou." */
+  --cor-selo-texto:#ffffff;            /* texto dentro das etiquetas de acerto/erro */
+
+  /* ---- 4. Menu lateral, barra do celular e painel "Bora treinar?" ---- */
+  --cor-menu-1:#6857c4;                /* menu: cor de cima do degradê */
+  --cor-menu-2:#8472db;                /* menu: cor de baixo do degradê */
+  --cor-menu-texto:#ffffff;            /* texto e ícones do menu */
+  --cor-menu-ativo-fundo:rgba(255,255,255,.9);  /* fundo do item de menu selecionado */
+  --cor-menu-ativo-texto:#4a3da6;      /* texto do item de menu selecionado */
+  --cor-menu-ativo-selo:#e6e1fb;       /* bolinha de número do item selecionado */
+  --cor-painel-1:#5b4dae;              /* painel "Bora treinar?": início do degradê */
+  --cor-painel-2:#6e5dcf;              /* painel "Bora treinar?": fim do degradê */
+  --cor-painel-texto:#ffffff;          /* texto sobre o painel */
+  --cor-aviso:#ffffff;                 /* mensagens de aviso sobre o painel */
+
+  /* ---- 5. Chave de tema (dia/noite) — as mesmas cores nos dois temas ---- */
+  --cor-chave-dia-1:#ffd9bd;           /* modo dia, esquerda do trilho: pêssego */
+  --cor-chave-dia-2:#ffb7e6;           /* modo dia: rosa */
+  --cor-chave-dia-3:#c3b4ff;           /* modo dia: lilás */
+  --cor-chave-dia-4:#8fd8ff;           /* modo dia, direita do trilho: azul claro */
+  --cor-chave-nuvem-1:#ffffff;         /* modo dia: nuvem pequena */
+  --cor-chave-nuvem-2:#d2f0ff;         /* modo dia: nuvem grande */
+  --cor-chave-noite-1:#3a1fa3;         /* modo noite, esquerda do trilho: índigo */
+  --cor-chave-noite-2:#8a44cf;         /* modo noite: roxo */
+  --cor-chave-noite-3:#e65ab8;         /* modo noite, direita do trilho: rosa */
+  --cor-chave-nuvem-noite:#c98cff;     /* modo noite: nuvem */
+  --cor-chave-estrela:#f3a6f2;         /* modo noite: estrelas e bolinhas */
+  --cor-chave-bolinha:#f6f6f8;         /* bola que desliza */
+  --cor-chave-bolinha-borda:#ffffff;   /* aro da bola */
+  --cor-chave-sombra:rgba(40,20,90,.35);  /* sombra do trilho e da bola */
+
+  /* ---- 6. Ícones dos cartões de matéria ---- */
+  --cor-icone-1-fundo:linear-gradient(135deg,#e8e3fc,#d9d1f8);  /* ícone roxo */
+  --cor-icone-2-fundo:linear-gradient(135deg,#fbe3f5,#f6cfee);  /* ícone rosa */
+  --cor-icone-2:#c04ba8;               /* desenho do ícone rosa */
+
+  /* ---- 7. Semestres e cartões das matérias (combinam com o painel "Bora treinar?") ---- */
+  --cor-semestre-1:#5b4dae;            /* faixa do semestre: início do degradê */
+  --cor-semestre-2:#7261d6;            /* faixa do semestre: fim do degradê */
+  --cor-semestre-texto:#ffffff;        /* texto da faixa do semestre e números da contagem */
+  --cor-semestre-texto-suave:rgba(255,255,255,.82);  /* "matérias" e "questões" na faixa do semestre */
+  --cor-cartao-materia-1:#ffffff;      /* cartão da matéria: cor de cima do degradê */
+  --cor-cartao-materia-2:#efecfd;      /* cartão da matéria: cor de baixo do degradê */
+  --cor-cartao-materia-borda:#d9d3f6;  /* contorno do cartão da matéria */
+
+  /* ---- 8. Gráfico do histórico e janelas de aviso ---- */
+  --cor-grafico-linha:#6554c8;         /* linha e área do gráfico "Histórico de resoluções" */
+  --cor-modal-fundo:rgba(46,36,110,.5);  /* escurecido atrás das janelas de aviso */
+}
+
+[data-tema="escuro"]{
+  color-scheme:dark;
+
+  /* ---- 1. Cores principais ---- */
+  --cor-primaria:#6c5bd1;
+  --cor-primaria-texto:#ffffff;
+  --cor-secundaria:#aa9fff;
+  --cor-realce:#7f72e8;
+  --cor-destaque:#e07fd0;
+  --cor-destaque-botao-1:#f192db;
+  --cor-destaque-botao-2:#e3a2f7;
+  --cor-destaque-botao-texto:#2d1b6b;
+  --cor-foco:#e0a800;
+
+  /* ---- 2. Fundo e texto ---- */
+  --cor-fundo:#15163a;
+  --cor-cartao:#1f2154;
+  --cor-cartao-suave:#2b2e66;
+  --cor-texto:#ecebff;
+  --cor-texto-suave:#9ea1cc;
+  --cor-borda:#3a3e7c;
+  --cor-sombra:rgba(6,6,30,.45);
+
+  /* ---- 3. Acerto e erro ---- */
+  --cor-acerto:#4fe3c1;
+  --cor-acerto-fundo:#16444d;
+  --cor-acerto-selo:#0f8f78;
+  --cor-erro:#ff6f9f;
+  --cor-erro-fundo:#4a2152;
+  --cor-erro-selo:#d03368;
+  --cor-selo-texto:#ffffff;
+
+  /* ---- 4. Menu lateral, barra do celular e painel ---- */
+  --cor-menu-1:#2a2468;
+  --cor-menu-2:#3b3290;
+  --cor-menu-texto:#ffffff;
+  --cor-menu-ativo-fundo:rgba(255,255,255,.9);
+  --cor-menu-ativo-texto:#4a3da6;
+  --cor-menu-ativo-selo:#e6e1fb;
+  --cor-painel-1:#2e2a72;
+  --cor-painel-2:#3d3592;
+  --cor-painel-texto:#ffffff;
+  --cor-aviso:#ffffff;
+
+  /* ---- 6. Ícones dos cartões de matéria ---- */
+  --cor-icone-1-fundo:#2c2f62;
+  --cor-icone-2-fundo:#432a5e;
+  --cor-icone-2:#f3a0e0;
+
+  /* ---- 7. Semestres e cartões das matérias ---- */
+  --cor-semestre-1:#2e2a72;
+  --cor-semestre-2:#4a40a8;
+  --cor-semestre-texto:#ffffff;
+  --cor-semestre-texto-suave:rgba(255,255,255,.82);
+  --cor-cartao-materia-1:#262866;
+  --cor-cartao-materia-2:#312e7a;
+  --cor-cartao-materia-borda:#4a478f;
+
+  /* ---- 8. Gráfico do histórico e janelas de aviso ---- */
+  --cor-grafico-linha:#e07fd0;         /* rosa (o mesmo destaque do site) */
+  --cor-modal-fundo:rgba(5,5,26,.7);
+}
